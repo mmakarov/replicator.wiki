@@ -1,0 +1,1 @@
+Some news here in sidebar will be good.
